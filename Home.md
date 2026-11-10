@@ -1,3 +1,7 @@
+# table of content
+1. [heading 1](#heading-1)
+2. [heading 2](#heading-2)
+
 # heading 1
 Here is my text
 
@@ -8,6 +12,8 @@ Here is my text
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ## heading 2
+
+![alt](url)
 
 ### heading 3
 
